@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudo Card - Secure Data</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Card Secure Data</h1>
+        
+        <!-- Card ID Input -->
+        <div class="input-group">
+            <label for="cardIdInput">Card ID:</label>
+            <input 
+                type="text" 
+                id="cardIdInput" 
+                placeholder="Enter Card ID"
+                value="695e2d6a67fe11d2dc629a1a"
+            >
+            <button id="loadCardBtn" onclick="loadCardData()">Load Card Data</button>
+        </div>
+
+        <!-- Status Messages -->
+        <div id="status" class="status hidden"></div>
+        <div id="error" class="error hidden"></div>
+
+        <!-- Card Display -->
+        <div id="cardContainer" class="card-container hidden">
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-type">VIRTUAL CARD</span>
+                    <span class="card-brand">VISA</span>
+                </div>
+                
+                <div class="card-body">
+                    <div class="card-field">
+                        <label>Card Number</label>
+                        <div id="cardNumber" class="secure-field"></div>
+                    </div>
+                    
+                    <div class="card-row">
+                        <div class="card-field">
+                            <label>CVV</label>
+                            <div id="cvv2" class="secure-field"></div>
+                        </div>
+                        
+                        <div class="card-field">
+                            <label>Default PIN</label>
+                            <div id="pin" class="secure-field"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Refresh Button -->
+        <div id="refreshContainer" class="hidden">
+            <button id="refreshBtn" onclick="loadCardData()">Refresh Card Data</button>
+        </div>
+    </div>
+
+    <!-- Sudo SecureProxy Script -->
+    <script src="https://js.securepro.xyz/sudo-show/1.1/ACiWvWF9tYAez4M498DHs.min.js"></script>
+    
+    <!-- Card JS -->
+    <script src="/js/card.js"></script>
+</body>
+</html>
